@@ -1,0 +1,8 @@
+node_modules/
+.env
+uploads/music/*
+uploads/recitations/*
+uploads/cover-art/*
+!uploads/music/.gitkeep
+!uploads/recitations/.gitkeep
+!uploads/cover-art/.gitkeep
