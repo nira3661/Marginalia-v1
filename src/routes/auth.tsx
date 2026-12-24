@@ -47,7 +47,7 @@ function AuthPage() {
         toast.success("Signed in successfully");
       } else {
         await signUp(email, password);
-        toast.success("Account created");
+        toast.success("Account created — check your email to verify your address");
       }
     } catch (err) {
       toast.error(err instanceof Error ? err.message : "Something went wrong");
@@ -81,7 +81,17 @@ function AuthPage() {
             />
           </div>
           <div className="grid gap-1.5">
-            <Label htmlFor="password">Password</Label>
+            <div className="flex items-center justify-between">
+              <Label htmlFor="password">Password</Label>
+              {mode === "signin" && (
+                <Link
+                  to="/forgot-password"
+                  className="text-[11px] text-muted-foreground hover:text-primary"
+                >
+                  Forgot password?
+                </Link>
+              )}
+            </div>
             <Input
               id="password"
               type="password"

@@ -22,6 +22,7 @@ export function takeReturnPath(): string | null {
 export type AuthUser = {
   id: string;
   email: string;
+  isVerified?: boolean;
   email_verified_at?: string | null;
   providers?: string[];
   created_at?: string;
